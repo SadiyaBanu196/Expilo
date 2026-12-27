@@ -1,0 +1,239 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Geist+Mono:wght@400;500;600&display=swap");
+@import "tailwindcss";
+
+@theme {
+  /* ----- Colors (GitBook design system) ----- */
+  --color-primary: #1c1917;
+  --color-on-primary: #ffffff;
+  --color-accent: #fe551b;
+  --color-accent-tint: #fff6f3;
+  --color-accent-wash: #fff8f6;
+  --color-accent-line: #ffddd1;
+  --color-promo-tint: #faf1ee;
+  --color-canvas: #ffffff;
+  --color-canvas-soft: #fafaf9;
+  --color-surface-muted: #efeeed;
+  --color-surface-nav-pill: #f4f3f2;
+  --color-surface-chip: #f5f5f5;
+  --color-ink: #1c1917;
+  --color-ink-muted: #57534d;
+  --color-ink-subtle: #79716b;
+  --color-hairline: #efeeed;
+  --color-hairline-strong: #d9d9d9;
+  --color-input: #dddddb;
+  --color-input-border: #dddddb;
+
+  /* ----- Typography ----- */
+  --font-sans: "Manrope", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    monospace;
+
+  /* ----- Border radius ----- */
+  --radius-none: 0px;
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-xxl: 20px;
+  --radius-2xl: 20px;
+  --radius-pill: 99px;
+  --radius-full: 9999px;
+
+  /* ----- Spacing ----- */
+  --spacing-section: 120px;
+
+  /* ----- Elevation ----- */
+  --shadow-pill-lift: 0 1px 5px rgba(0, 0, 0, 0.05);
+  --shadow-mockup: 0 4px 12px rgba(0, 0, 0, 0.15);
+  --shadow-float: 0 3px 97px rgba(0, 0, 0, 0.08);
+}
+
+@layer base {
+  :root {
+    --color-primary: #1c1917;
+    --color-on-primary: #ffffff;
+    --color-accent: #fe551b;
+    --color-accent-tint: #fff6f3;
+    --color-accent-wash: #fff8f6;
+    --color-accent-line: #ffddd1;
+    --color-promo-tint: #faf1ee;
+    --color-canvas: #ffffff;
+    --color-canvas-soft: #fafaf9;
+    --color-surface-muted: #efeeed;
+    --color-surface-nav-pill: #f4f3f2;
+    --color-surface-chip: #f5f5f5;
+    --color-ink: #1c1917;
+    --color-ink-muted: #57534d;
+    --color-ink-subtle: #79716b;
+    --color-hairline: #efeeed;
+    --color-hairline-strong: #d9d9d9;
+    --color-input-border: #dddddb;
+
+    --space-xxs: 4px;
+    --space-xs: 8px;
+    --space-sm: 12px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-xxl: 64px;
+    --space-section: 120px;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  html[lang="te"] body {
+    line-height: 1.65;
+  }
+
+  * {
+    border-color: var(--color-hairline);
+  }
+}
+
+@layer utilities {
+  /* ----- Typography scale (GitBook) ----- */
+  .text-display {
+    font-size: 45px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.9px;
+  }
+  .text-headline {
+    font-size: 38px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.76px;
+  }
+  .text-heading-lg {
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.64px;
+  }
+  .text-form-title {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 28px;
+    letter-spacing: -0.4px;
+  }
+  .text-heading-md {
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: -0.48px;
+  }
+  .text-title {
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: -0.4px;
+  }
+  .text-lead {
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: -0.18px;
+  }
+  .text-body {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+    letter-spacing: 0;
+  }
+  .text-button {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.48px;
+  }
+  .text-form-label {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  .text-nav-link {
+    font-size: 14px;
+    font-weight: 460;
+    line-height: 1.5;
+    letter-spacing: 0.14px;
+  }
+  .text-button-sm {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+  .text-body-sm {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+  .text-chip {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.28px;
+  }
+  .text-input {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0;
+  }
+  .text-list-item {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+  .text-caption {
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6;
+    letter-spacing: 0;
+  }
+  .text-eyebrow-lg {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.28px;
+    text-transform: uppercase;
+  }
+  .text-eyebrow {
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.24px;
+    text-transform: uppercase;
+  }
+
+  /* ----- GitBook inline text link & featured gradient ----- */
+  .gitbook-text-link {
+    color: var(--color-ink);
+    text-decoration: underline;
+    text-decoration-color: var(--color-accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+  }
+  .gitbook-featured-wash {
+    background-image: linear-gradient(
+      225deg,
+      rgba(254, 85, 27, 0.08) 3%,
+      rgba(255, 255, 255, 0) 61%
+    );
+  }
+}
